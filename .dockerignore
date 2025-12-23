@@ -1,0 +1,51 @@
+# Version control
+**/.git
+**/.gitignore
+**/.github
+
+# Node.js
+**/node_modules
+**/npm-debug.log
+
+# Build outputs
+**/.next
+**/.tanstack
+**/.output
+**/.nitro
+**/.turbo
+**/dist
+**/out
+
+# Environment variables
+**/.env
+**/.env.*
+
+# OS generated files
+**/.DS_Store
+**/Thumbs.db
+
+# IDEs
+**/.vscode
+
+# Coverage
+**/coverage
+
+# Docker
+**/Dockerfile
+**/.dockerignore
+**/docker
+
+# Various
+**/README.md
+**/compose.yaml
+**/messages.d.ts
+**/postman
+
+# Logs
+**/logs
+**/*.log
+
+# Temporary files
+**/tmp
+**/temp
+**/.temp

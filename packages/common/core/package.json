@@ -1,0 +1,21 @@
+{
+  "name": "@repo/common-core",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts",
+    "./prepare/*": "./src/lib/prepare/*.ts"
+  },
+  "peerDependencies": {
+    "@t3-oss/env-core": "0.13.10",
+    "unist-util-visit": "^5.0.0",
+    "uuid": "^13.0.0",
+    "yaml": "^2.8.2",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@repo/config-typescript": "workspace:*",
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^24.10.4",
+    "typescript": "5.9.3"
+  }
+}

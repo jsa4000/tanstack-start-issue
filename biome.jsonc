@@ -1,0 +1,104 @@
+{
+  "root": true,
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "extends": ["ultracite/core"],
+  "files": {
+    "ignoreUnknown": false,
+    "includes": [
+      "**/*",
+      "!**/routeTree.gen.ts"
+    ]
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "suspicious": {
+        // TODO: unknownAtRules error for tailwind v4
+        // https://github.com/biomejs/biome/issues/7223#issuecomment-3291741981
+        "noUnknownAtRules": "off",
+        "noConsole": "off",
+        "noDuplicateCustomProperties": "off",
+        "noArrayIndexKey": "off"
+      },
+      "performance": {
+        "noNamespaceImport": "off",
+        "noBarrelFile": "off"
+      },
+      "style": {
+        "noHeadElement": "off",
+        "noProcessEnv": "error",
+        "noMagicNumbers": "off",
+        "useBlockStatements": "off",
+        "noNestedTernary": "off",
+        "useConsistentTypeDefinitions": {
+          "level": "warn",
+          "options": {
+            "style": "type"
+          }
+        }
+      },
+      "correctness": {
+        "noUnusedImports": {
+          "level": "warn",
+          "fix": "safe"
+        }
+      },
+      "complexity": {
+        "noForEach": "off",
+        "noExcessiveCognitiveComplexity": {
+          "level": "warn",
+          "options": {
+            "maxAllowedComplexity": 19
+          }
+        }
+      },
+      "nursery": {
+        "useSortedClasses": {
+          "level": "warn",
+          "fix": "safe",
+          "options": {
+            "attributes": ["classList"],
+            "functions": ["clsx", "cva", "tw", "tw.*"]
+          }
+        },
+        "useMaxParams": {
+          "level": "warn",
+          "options": {
+            "max": 6
+          }
+        },
+        "noShadow": "off",
+        "noLeakedRender": "off"
+      },
+      "a11y": {
+        "useAnchorContent": "off",
+        "noSvgWithoutTitle": "off",
+        "useKeyWithClickEvents": "off",
+        "noNoninteractiveElementInteractions": "off",
+        "useSemanticElements": "off"
+      }
+    },
+    "includes": [
+      "**/*",
+      "!packages/components/src/ui/**/*.tsx",
+      "!packages/components/src/motion/**/*.tsx",
+      "!packages/components/src/ai/**/*.tsx"
+    ]
+  },
+  "formatter": {
+    "enabled": true,
+    "lineWidth": 120
+  },
+  "overrides": [
+    {
+      "includes": ["**/routes/**/*"],
+      "linter": {
+        "rules": {
+          "style": {
+            "useFilenamingConvention": "off"
+          }
+        }
+      }
+    }
+  ]
+}

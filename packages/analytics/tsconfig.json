@@ -1,0 +1,8 @@
+{
+  "extends": "@repo/config-typescript/react.json",
+  "compilerOptions": {
+    "types": ["@repo/config-typescript", "node"]
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@repo/analytics",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "peerDependencies": {
+    "@repo/common-react": "workspace:*",
+    "react-ga4": "^2.1.0",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@repo/config-typescript": "workspace:*",
+    "@types/node": "^24.10.4",
+    "@types/react": "^19.2.7",
+    "typescript": "5.9.3"
+  }
+}
